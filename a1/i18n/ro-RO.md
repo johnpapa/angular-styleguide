@@ -2707,7 +2707,7 @@ Unit testurile ajută la menținerea curățeniei codului, iar din acest motiv a
 ### jsDoc
 ###### [Style [Y220](#style-y220)]
 
-  - Dacă planifici să produci documentație, folosește sintaxa [`jsDoc`](http://usejsdoc.org/) pentru a documenta numele de funcții, descrierile, parametrii și returnurile. Folosește `@namespace` și `@memberOf` pentru a potrivi structura aplicației.
+  - Dacă planifici să produci documentație, folosește sintaxa [`jsDoc`](https://jsdoc.app/) pentru a documenta numele de funcții, descrierile, parametrii și returnurile. Folosește `@namespace` și `@memberOf` pentru a potrivi structura aplicației.
 
     *De ce?*: Poți genera (și regenera) documentație din codul tău, în locul scrierii sale de la 0.
 
@@ -2835,7 +2835,7 @@ Unit testurile ajută la menținerea curățeniei codului, iar din acest motiv a
 ### Folosește un Fișier de Opțiuni
 ###### [Style [Y235](#style-y235)]
 
-  - Folosește JSCS pentru verificarea stilului codului tău JavaScript și asigură-te că personalizezi fișierul de opțiuni JSCS și-l incluzi în source control. Vezi [documentația JSCS](http://jscs.info/).
+  - Folosește JSCS pentru verificarea stilului codului tău JavaScript și asigură-te că personalizezi fișierul de opțiuni JSCS și-l incluzi în source control. Vezi [documentația JSCS](https://eslint.org/docs/latest/use/migrating-from-jscs).
     
     *De ce?*: Furnizează o primă alertă înaintea comiterii codului în source control.
 

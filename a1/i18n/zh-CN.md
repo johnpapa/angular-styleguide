@@ -2519,7 +2519,7 @@ Angular社区是一个热衷于分享经验的令人难以置信的社区，尽�
 ### jsDoc
 ###### [Style [Y220](#style-y220)]
 
-  - 如果你准备做一个文档，那么就使用[`jsDoc`](http://usejsdoc.org/)的语法来记录函数名、描述、参数和返回值。使用`@namespace`和`@memberOf`来匹配应用程序结构。
+  - 如果你准备做一个文档，那么就使用[`jsDoc`](https://jsdoc.app/)的语法来记录函数名、描述、参数和返回值。使用`@namespace`和`@memberOf`来匹配应用程序结构。
 
     *为什么？*：你可以从代码中生成（重新生成）文档，而不必从头开始编写文档。
 
@@ -2648,7 +2648,7 @@ Angular社区是一个热衷于分享经验的令人难以置信的社区，尽�
 ### 用一个Options文件
 ###### [Style [Y235](#style-y235)]
 
-  - 使用JSCS检查代码规范，确保你的代码控制中有定制的JSCS options文件，在这里[JSCS docs](http://www.jscs.info)查看更多信息。
+  - 使用JSCS检查代码规范，确保你的代码控制中有定制的JSCS options文件，在这里[JSCS docs](https://eslint.org/docs/latest/use/migrating-from-jscs)查看更多信息。
 
     *为什么？*：提交代码前第一时间提供一个预警。
 

@@ -2273,7 +2273,7 @@ ou *Comentários*
 
 ### jsDoc
 
-  - Se você planeja produzir documentação, use a sintaxe [`jsDoc`](http://usejsdoc.org/) para documentar nomes, descrições, parâmetros e retornos de funções. Use `@namespace` e `@memberOf` para adequar à estrutura de sua aplicação.
+  - Se você planeja produzir documentação, use a sintaxe [`jsDoc`](https://jsdoc.app/) para documentar nomes, descrições, parâmetros e retornos de funções. Use `@namespace` e `@memberOf` para adequar à estrutura de sua aplicação.
 
     **Por quê?** Você pode gerar (e regerar) documentação a partir do seu código ao invés de escrever do zero.
 
