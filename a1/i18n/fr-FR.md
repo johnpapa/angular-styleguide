@@ -2598,7 +2598,7 @@ Les tests unitaires aident à maintenir un code source propre, ainsi j'ai inclus
 ### jsDoc
 ###### [Style [Y220](#style-y220)]
 
-  - Si vous prévoyez de documenter votre code source, utilisez la syntaxe [`jsDoc`](http://usejsdoc.org/) pour documenter les noms des fonctions, leur descriptions, paramètres et valeurs de retour. Utilisez `@namespace` et `memberOf` pour s'adapter à l'architecture de votre application.
+  - Si vous prévoyez de documenter votre code source, utilisez la syntaxe [`jsDoc`](https://jsdoc.app/) pour documenter les noms des fonctions, leur descriptions, paramètres et valeurs de retour. Utilisez `@namespace` et `memberOf` pour s'adapter à l'architecture de votre application.
 
     *Pourquoi ?* : Vous pouvez générer (et regénérer) la documentation à partir de votre code, au lieu de l'écrire intégralement.
 
@@ -2727,7 +2727,7 @@ Les tests unitaires aident à maintenir un code source propre, ainsi j'ai inclus
 ### Utiliser un fichier de configuration
 ###### [Style [Y235](#style-y235)]
 
-  - Utilisez JSCS pour valider vos styles de code pour votre JavaScript et pensez à personnaliser vos options pour JSCS et de l'inclure dans votre gestionnaire de versioning. Vous pouvez consulter la [documentation de JSCS](http://www.jscs.info) pour voir les détails et les options.
+  - Utilisez JSCS pour valider vos styles de code pour votre JavaScript et pensez à personnaliser vos options pour JSCS et de l'inclure dans votre gestionnaire de versioning. Vous pouvez consulter la [documentation de JSCS](https://eslint.org/docs/latest/use/migrating-from-jscs) pour voir les détails et les options.
 
     *Pourquoi ?* : Fournit une première alerte avant de *commiter* sur votre gestionnaire de versioning.
 

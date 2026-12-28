@@ -3,7 +3,12 @@
 [![AI Ready](https://img.shields.io/badge/AI--Ready-yes-brightgreen?style=flat)](https://github.com/johnpapa/ai-ready)
 
 ## Versions
-There are multiple versions of Angular, and thus there are multiple versions of the guide. Choose your guide appropriately.
+**Building with Angular today? Use the [official Angular style guide](https://angular.dev/style-guide).** It is kept up to date with current Angular releases.
+
+The guides in this repository are kept for teams on older versions:
+
+- **Angular 1 (AngularJS, 1.x)**: the full guide is here. AngularJS support [ended in January 2022](https://docs.angularjs.org/misc/version-support-status).
+- **Angular 2 and later**: the guide moved to the official Angular docs. The page here points you there.
 
 ### Angular 1 Style Guide
 [The Angular 1 Style Guide](https://github.com/johnpapa/angular-styleguide/tree/main/a1/README.md).

@@ -2505,7 +2505,7 @@ Las pruebas unitarias ayudan a mantener el código limpio, así que incluyo algu
 ### jsDoc
 ###### [Style [Y220](#style-y220)]
 
-  - Si planeas producir documentación, usa la sintaxis [`jsDoc`](http://usejsdoc.org/) para documentar nombres de funciones, descripción, parámetros y devoluciones. Usa `@namespace` y `@memberOf` para igualar la estructura de tu aplicación.
+  - Si planeas producir documentación, usa la sintaxis [`jsDoc`](https://jsdoc.app/) para documentar nombres de funciones, descripción, parámetros y devoluciones. Usa `@namespace` y `@memberOf` para igualar la estructura de tu aplicación.
 
     *¿Por qué?*: Puedes generar (y regenerar) documentación desde tu código, en lugar de escribirla desde cero.
 

@@ -2526,7 +2526,7 @@ Unit-Tests tragen dazu bei, sauberen Code zu erhalten. Daher habe ich einige mei
 ### jsDoc
 ###### [Style [Y220](#style-y220)]
 
-  - Wenn sie eine Dokumentation planen, dann nutzen Sie die [`jsDoc`](http://usejsdoc.org/)-Syntax, um Funktionsnamen, Beschreibungen, Parameter und Rückgabewerte zu dokumentieren. Benutzen Sie `@namespace` und `@memberOf`, um Ihre Anwendungsstruktur mit abzubilden.
+  - Wenn sie eine Dokumentation planen, dann nutzen Sie die [`jsDoc`](https://jsdoc.app/)-Syntax, um Funktionsnamen, Beschreibungen, Parameter und Rückgabewerte zu dokumentieren. Benutzen Sie `@namespace` und `@memberOf`, um Ihre Anwendungsstruktur mit abzubilden.
 
     *Warum?*: Sie können die Dokumentation immer wieder aus ihrem Code generieren, statt sie neu zu schreiben.
 

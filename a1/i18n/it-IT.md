@@ -2616,7 +2616,7 @@ Gli unit test aiutano a mantenere il codice più chiaro, perciò ho incluso alcu
 ### jsDoc
 ###### [Stile [Y220](#stile-y220)]
 
-  - Se hai intenzione di produrre documentazione, usa la sintassi di [`jsDoc`](http://usejsdoc.org/) per documentare nomi di funzione, descrizione, parametri e ciò che ritorna. Usa `@namespace` e `@memberOf` per adattarlo alla stuttura della tua app.
+  - Se hai intenzione di produrre documentazione, usa la sintassi di [`jsDoc`](https://jsdoc.app/) per documentare nomi di funzione, descrizione, parametri e ciò che ritorna. Usa `@namespace` e `@memberOf` per adattarlo alla stuttura della tua app.
 
     *Perché?*: Puoi generare (e rigenerare) documentazione dal tuo codice, invece di scriverlo partendo da zero.
 
@@ -2745,7 +2745,7 @@ Gli unit test aiutano a mantenere il codice più chiaro, perciò ho incluso alcu
 ### Usa un file di opzioni
 ###### [Stile [Y235](#stile-y235)]
 
-  - Usa JSCS per il controllo dello stile del tuo codice JavaScript ed assicurati di personalizzare il file di opzioni JSCS ed includerlo nel source control. Vedi [JSCS docs](http://www.jscs.info) per i dettagli sulle opzioni.
+  - Usa JSCS per il controllo dello stile del tuo codice JavaScript ed assicurati di personalizzare il file di opzioni JSCS ed includerlo nel source control. Vedi [JSCS docs](https://eslint.org/docs/latest/use/migrating-from-jscs) per i dettagli sulle opzioni.
 
     *Perché?*: Fornisce un iniziale avvertimento prima di fare il commit di qualunque codice al source control.
 
